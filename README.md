@@ -1,1 +1,1 @@
-# c-practises
+# c-practise
